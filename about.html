@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me | My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="about-page">
+  <div class="site-wrapper">
+    <header>
+      <div class="container">
+        <nav>
+          <div class="brand">🩺 RAVIKUMAR.M</div>
+          <div class="nav-controls">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+            <button class="hamburger" id="navToggle" aria-label="Open menu">☰</button>
+          </div>
+          <div class="menu" id="mainMenu">
+            <a href="index.html#home">Home</a>
+            <a class="active" href="about.html#about">About</a>
+            <a href="projects.html#projects">Projects</a>
+            <a href="contact.html#contact">Contact</a>
+          </div>
+        </nav>
+        <div id="themeStatus" class="sr-only" aria-live="polite"></div>
+      </div>
+    </header>
+    <main class="container">
+      <section id="about" class="section animate">
+        <h2>About Me</h2>
+        <p>Results-driven Biomedical Engineer skilled in medical devices, biosensors, and healthcare technology. Experienced in problem-solving, data analysis, and cross-functional collaboration. Seeking challenging roles to apply engineering expertise and deliver innovation in healthcare solutions.</p>
+      </section>
+      <section class="section animate">
+        <h2>Education</h2>
+        <div class="education-grid">
+          <article class="education-card">
+            <div class="education-icon">🎓</div>
+            <div>
+              <h3>B.E. Biomedical Engineering</h3>
+              <p class="subtle">K.S.R Institute for Engineering and Technology</p>
+              <p class="small">2022 - 2026 • CGPA 8.3</p>
+              <p>Specialized in biomedical instrumentation and medical device prototyping.</p>
+            </div>
+          </article>
+          <article class="education-card">
+            <div class="education-icon">🎓</div>
+            <div>
+              <h3>HSE +2</h3>
+              <p class="subtle">St. Michael's Higher Secondary School, Erode</p>
+              <p class="small">2022 • 75%</p>
+              <p>Focused on physics, chemistry and biology with strong analytical coursework.</p>
+            </div>
+          </article>
+          <article class="education-card">
+            <div class="education-icon">🎓</div>
+            <div>
+              <h3>SSLC</h3>
+              <p class="subtle">St. Sebastian's High School, Erode</p>
+              <p class="small">2020 • 79%</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section animate play-3d">
+        <h2>Experience & Internships</h2>
+        <div class="experience-list">
+          <article class="experience-card">
+            <div class="experience-icon">🏥</div>
+            <div>
+              <h3>MMCH Hospital (Internship)</h3>
+              <p class="small">Dec 2025 • 2 weeks</p>
+              <p>Worked on medical device maintenance, patient monitoring systems and hospital biosensor workflows.</p>
+            </div>
+          </article>
+          <article class="experience-card">
+            <div class="experience-icon">🩺</div>
+            <div>
+              <h3>Healthwatch (ECG Analyst Intern)</h3>
+              <p class="small">March 2026 • 2 weeks</p>
+              <p>Analyzed ECG data, assisted calibration of pulse sensors and contributed to signal quality validation processes.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section animate play-3d">
+        <h2>Professional Skills</h2>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3><img class="skill-head-icon" src="assets/skill-pcb.svg" alt="PCB" /> PCB & Hardware</h3>
+            <ul>
+              <li>PCB Layout</li>
+              <li>KiCad / Proteus</li>
+              <li>Circuit Testing</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><img class="skill-head-icon" src="assets/skill-embedded.svg" alt="Embedded" /> Embedded Systems</h3>
+            <ul>
+              <li>Arduino / ESP32</li>
+              <li>STM32</li>
+              <li>Sensor Integration</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><img class="skill-head-icon" src="assets/skill-programming.svg" alt="Programming" /> Programming</h3>
+            <ul>
+              <li>C / C++</li>
+              <li>Python</li>
+              <li>MATLAB</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><img class="skill-head-icon" src="assets/skill-tools.svg" alt="Tools" /> Tools</h3>
+            <ul>
+              <li>SolidWorks</li>
+              <li>Git</li>
+              <li>ThingSpeak</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 RAVIKUMAR.M</footer>
+  </div>
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">↑</button>
+  <script src="scripts.js"></script>
+</body>
+</html>

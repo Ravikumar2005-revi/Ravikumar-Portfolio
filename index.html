@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | My Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-wrapper">
+    <header>
+      <div class="container">
+        <nav>
+          <div class="brand">🩺 RAVIKUMAR.M</div>
+          <div class="nav-controls">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+            <button class="hamburger" id="navToggle" aria-label="Open menu">☰</button>
+          </div>
+          <div class="menu" id="mainMenu">
+            <a class="active" href="index.html#home">Home</a>
+            <a href="about.html#about">About</a>
+            <a href="projects.html#projects">Projects</a>
+            <a href="contact.html#contact">Contact</a>
+          </div>
+        </nav>
+        <div id="themeStatus" class="sr-only" aria-live="polite"></div>
+      </div>
+    </header>
+    <main class="container">
+      <section id="home" class="hero-section animate">
+        <h1>🩺 IoT Engineer & App Developer</h1>
+        <p class="sub">Building practical embedded systems and web applications for healthcare automation and real-world IoT use cases. Focused on user-centric engineering, reliable data pipelines, and device software that scales.</p>
+        <div class="hero-actions">
+          <a class="btn" href="about.html">About Me →</a>
+          <a class="btn" href="contact.html" style="background:#fff; color: var(--primary); border:1px solid var(--primary);">Get In Touch</a>
+          <a class="btn" href="resume.pdf" download style="background:#28a745;">Download Resume</a>
+        </div>
+      </section>
+
+      <section class="section animate">
+        <div class="stats-grid">
+          <article class="stat-card">
+            <h3>2+</h3>
+            <p>Projects Completed</p>
+          </article>
+          <article class="stat-card">
+            <h3>8+</h3>
+            <p>Months Experience</p>
+          </article>
+          <article class="stat-card">
+            <h3>7+</h3>
+            <p>Technologies Learning</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 RAVIKUMAR.M</footer>
+  </div>
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">↑</button>
+  <script src="scripts.js"></script>
+</body>
+</html>
